@@ -1,0 +1,75 @@
+/* Reset style dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body style */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #fdfbfb, #ebedee);
+  color: #333;
+  padding: 40px;
+  line-height: 1.6;
+}
+
+/* Judul utama */
+h1 {
+  font-size: 36px;
+  color: #6a0dad;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Paragraf pembuka */
+p {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Subjudul */
+h4 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* List identitas */
+ul {
+  list-style-type: none;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 0 auto 30px auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+ul li {
+  font-size: 18px;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+ul li:last-child {
+  border-bottom: none;
+}
+
+/* Gambar */
+img {
+  display: block;
+  max-width: 200px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 5px solid #6a0dad;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
